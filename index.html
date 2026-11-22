@@ -3,198 +3,268 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hare Run — Privacy Policy</title>
+<title>Hare Run: Wild Chase Survival — Official Page &amp; Privacy Policy</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Privacy policy for Hare Run (com.harerun.app) by Bunvaro Games.">
+<meta name="description" content="Hare Run: Wild Chase Survival — Top-down arcade chase &amp; survival game by Bunvaro Games. Outrun the hunting pack, rescue your young, and survive the daily arcade chase.">
 <!--
-  PUBLISHED ARTEFACT. The source of truth is docs/PRIVACY_POLICY.md in the game
-  repo (harerun_godot, the Godot build this policy describes) — edit that first,
-  then mirror the change here, and bump the effective date. A policy that drifts
-  from the app is worse than no policy.
-
-  No external requests by design: no web fonts, no analytics, no CDN. A privacy
-  policy page that loads Google Fonts would hand every visitor's IP address to
-  Google while the text explains how little we collect. System fonts only.
+  PUBLISHED ARTEFACT. The privacy policy section below mirrors docs/PRIVACY_POLICY.md
+  in the harerun_godot repository — edit docs/PRIVACY_POLICY.md first, mirror the
+  change here, and bump the effective date. Keep #delete-your-data intact for the
+  Google Play Data Safety link: https://bunvarogames.github.io/harerun/#delete-your-data.
+  No external fonts, cookies, or web analytics on this page by design.
 -->
 <style>
   :root {
-    --bg:#1B1A14; --ink:#E8DDC6; --dim:#9A8765; --accent:#C8A574; --rule:#2E2C22;
+    --bg:#1B1A14;
+    --card:#232119;
+    --ink:#E8DDC6;
+    --body:#CFC3A8;
+    --dim:#9A8765;
+    --accent:#C8A574;
+    --moss:#5A6B3A;
+    --btn-ink:#0E0D08;
+    --rule:#2E2C22;
   }
   * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
   body {
     margin:0; padding:0; background:var(--bg); color:var(--ink);
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     font-size:17px; line-height:1.6; -webkit-text-size-adjust:100%;
   }
-  main { max-width:44rem; margin:0 auto; padding:3rem 1.25rem 5rem; }
+  main { max-width:48rem; margin:0 auto; padding:2.5rem 1.25rem 5rem; }
   h1, h2, h3 { font-family:Georgia,"Times New Roman",serif; font-weight:600; line-height:1.25; }
-  h1 { font-size:2rem; font-style:italic; margin:0 0 .35rem; }
-  h2 { font-size:1.3rem; margin:2.6rem 0 .75rem; color:var(--ink); }
-  h3 { font-size:1.05rem; margin:1.8rem 0 .5rem; color:var(--accent); }
-  .meta { color:var(--dim); font-size:.95rem; margin:0 0 2rem; }
-  .meta div { margin:.15rem 0; }
-  hr { border:0; border-top:1px solid var(--rule); margin:2rem 0; }
-  p, li { color:#CFC3A8; }
+  h1 { font-size:2.15rem; font-style:italic; margin:0 0 .45rem; color:var(--ink); }
+  h2 { font-size:1.35rem; margin:2.4rem 0 .75rem; color:var(--ink); }
+  h3 { font-size:1.05rem; margin:1.6rem 0 .5rem; color:var(--accent); }
+  p, li { color:var(--body); }
   strong { color:var(--ink); }
   em { color:var(--dim); }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+
+  .hero {
+    background:linear-gradient(180deg, rgba(200,165,116,0.08) 0%, rgba(27,26,20,0) 100%);
+    border:1px solid var(--rule);
+    border-radius:12px;
+    padding:2rem 1.5rem;
+    margin-bottom:2rem;
+  }
+  .badge {
+    display:inline-block;
+    font-size:.78rem;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--accent);
+    background:rgba(200,165,116,0.12);
+    border:1px solid rgba(200,165,116,0.35);
+    border-radius:999px;
+    padding:.2rem .75rem;
+    margin-bottom:.9rem;
+  }
+  .tagline { font-size:1.1rem; color:var(--body); margin:.5rem 0 1.4rem; }
+  .cta-row { display:flex; flex-wrap:wrap; gap:.85rem; align-items:center; }
+  .btn-primary {
+    display:inline-block;
+    background:var(--accent);
+    color:var(--btn-ink);
+    font-weight:700;
+    text-decoration:none;
+    padding:.75rem 1.35rem;
+    border-radius:8px;
+    font-size:1rem;
+  }
+  .btn-secondary {
+    display:inline-block;
+    color:var(--accent);
+    border:1px solid rgba(200,165,116,0.45);
+    text-decoration:none;
+    padding:.7rem 1.1rem;
+    border-radius:8px;
+    font-size:.95rem;
+  }
+
+  .modes {
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(13rem, 1fr));
+    gap:1rem;
+    margin:1.5rem 0 1.75rem;
+  }
+  .mode-card {
+    background:var(--card);
+    border:1px solid var(--rule);
+    border-radius:10px;
+    padding:1.1rem 1.15rem;
+  }
+  .mode-card h3 { margin:0 0 .35rem; font-size:1rem; letter-spacing:.04em; text-transform:uppercase; }
+  .mode-card p { margin:0; font-size:.95rem; line-height:1.45; }
+
+  .meta { color:var(--dim); font-size:.95rem; margin:0 0 1.75rem; }
+  .meta div { margin:.15rem 0; }
   ul { padding-left:1.15rem; }
   li { margin:.55rem 0; }
-  a { color:var(--accent); text-overflow:ellipsis; overflow-wrap:anywhere; }
-  .store { margin:2.5rem 0 0; }
-  .store img { display:block; margin-left:-12px; }
-  footer { margin-top:3.5rem; padding-top:1.25rem; border-top:1px solid var(--rule);
-           color:var(--dim); font-size:.85rem; }
-  @media (max-width:480px) { body { font-size:16px; } h1 { font-size:1.6rem; } main { padding-top:2rem; } }
+  footer { margin-top:3.5rem; padding-top:1.25rem; border-top:1px solid var(--rule); color:var(--dim); font-size:.85rem; }
+  @media (max-width:480px) {
+    body { font-size:16px; }
+    h1 { font-size:1.7rem; }
+    main { padding-top:1.5rem; }
+    .hero { padding:1.4rem 1.1rem; }
+  }
 </style>
 </head>
 <body>
 <main>
 
-<h1>Hare Run — Privacy Policy</h1>
+<section class="hero">
+  <span class="badge">Bunvaro Games &middot; Top-Down Arcade Survival</span>
+  <h1>Hare Run: Wild Chase Survival</h1>
+  <p class="tagline">
+    Outrun the hunting pack, rescue your young, and survive the daily arcade chase.
+    Every pup you carry raises what you stand to lose &mdash; sprint when a hound turns red,
+    hide in the bushes to break line of sight, and throw a mint decoy when the pincer closes.
+  </p>
+  <div class="cta-row">
+    <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.harerun.app" rel="noopener">Get it on Google Play</a>
+    <a class="btn-secondary" href="#privacy-policy">Privacy Policy</a>
+    <a class="btn-secondary" href="#delete-your-data">Delete My Data</a>
+  </div>
+</section>
+
+<section aria-label="Game Modes">
+  <div class="modes">
+    <div class="mode-card">
+      <h3>Campaign</h3>
+      <p>Ten hand-crafted fields across meseta, forest, and tundra &mdash; each with its own ground and danger.</p>
+    </div>
+    <div class="mode-card">
+      <h3>Endless</h3>
+      <p>One run. Draft upgrades wave by wave in a roguelike wave draft, or take high-stakes risk cards for &times;2 score.</p>
+    </div>
+    <div class="mode-card">
+      <h3>Daily Run</h3>
+      <p>Today's gauntlet: one shared seed for everyone worldwide. Three attempts a day to top the board.</p>
+    </div>
+  </div>
+  <p>
+    <strong>No forced ads or banners</strong> &mdash; only an optional rewarded video if you choose a
+    <em>Last Escape</em> second chance in Endless. No account required.
+  </p>
+</section>
+
+<hr id="privacy-policy">
+
+<h2>Privacy Policy</h2>
 <div class="meta">
-  <div><strong>Effective date:</strong> 2026-10-09</div>
+  <div><strong>Effective date:</strong> 2026-11-22</div>
   <div><strong>App:</strong> Hare Run (com.harerun.app)</div>
   <div><strong>Developer:</strong> Bunvaro Games</div>
   <div><strong>Contact:</strong> <a href="mailto:bunvarogames@gmail.com">bunvarogames@gmail.com</a></div>
 </div>
 
-<hr>
-
 <h2>1. Summary</h2>
-<p>Hare Run is a single-player arcade chase game with an optional online leaderboard.
-We keep data collection to the minimum needed to run the game and the leaderboard.
-We do <strong>not</strong> collect your real name, email, phone number, precise location,
-photos, contacts, or an advertising identifier. We do not sell your data and we do not
-share it with third parties for advertising.</p>
-<p>This policy is kept consistent with our Google Play Data Safety disclosure: the
-play-session summary is <strong>off until you consent</strong>, there is no crash reporting
-or diagnostics of any kind, and the leaderboard stores your nickname and score — which you
-can delete yourself from inside the game.</p>
+<p>Hare Run is a single-player arcade chase game with an optional online leaderboard and voluntary rewarded video ads.
+We keep our own data collection to the minimum needed to run the game and the leaderboard.
+Bunvaro Games' own servers do <strong>not</strong> collect your real name, email, phone number, precise location,
+photos, contacts, or an advertising identifier, and the game contains <strong>no forced ads or banners</strong> &mdash;
+only an optional rewarded video (<em>Last Escape</em> in Endless mode) served by Google AdMob if you choose to watch one.</p>
+<p>This policy is kept consistent with our Google Play Data Safety disclosure: the play-session summary is
+<strong>off until you consent</strong>, there is no crash reporting or diagnostics of any kind, and the leaderboard stores your
+nickname and score &mdash; which you can delete yourself from inside the game.</p>
 
 <h2>2. What we collect and why</h2>
 <ul>
-  <li><strong>Pseudonymous account identifier (user ID).</strong> The first time something
-  needs an account — you open the leaderboard, you finish an Endless or Daily run (its score
-  is posted to the board automatically), or you agree to share play data — Firebase
-  Anonymous Authentication creates a random pseudonymous identifier.
-  <strong>It is not created while you only play the Campaign</strong>: until one of those
-  three things happens, no identifier exists and nothing about you leaves your device. The
-  identifier is
-  <strong>considered personal data under the GDPR</strong> even though it is not your name,
-  email, or any directly identifying detail — and we treat it accordingly.
+  <li><strong>Optional rewarded video ads (Google AdMob).</strong> If you run out of Golden Carrots in Endless mode
+  and choose to watch a rewarded video for a <em>Last Escape</em> second chance, the Google Mobile Ads SDK
+  (<code>com.google.android.libraries.ads.mobile.sdk</code>) loads and displays the ad. To serve the ad and prevent fraud,
+  Google may collect and process your device's Advertising ID, coarse IP-based location, device information, and
+  ad-interaction diagnostics under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.
+  You can reset or delete your Advertising ID at any time in your Android device settings
+  (<em>Settings &rarr; Privacy &rarr; Ads</em>).<br>
+  <em>Purpose: optional rewarded video revival on player request.</em></li>
+
+  <li><strong>Pseudonymous account identifier (user ID).</strong> The first time something needs an account &mdash; you open
+  the leaderboard, you finish an Endless or Daily run (its score is posted to the board automatically), or you agree to share
+  play data &mdash; Firebase Anonymous Authentication creates a random pseudonymous identifier.
+  <strong>It is not created while you only play the Campaign</strong>: until one of those three things happens, no identifier exists
+  and nothing about you leaves your device. The identifier is <strong>considered personal data under the GDPR</strong> even though
+  it is not your name, email, or any directly identifying detail &mdash; and we treat it accordingly.<br>
   <em>Purpose: to own your leaderboard entry so only you can update it.</em></li>
 
-  <li><strong>Nickname.</strong> When an Endless or Daily run ends, its score is posted to
-  the global leaderboard and the nickname you chose is stored and shown publicly to other
-  players. <strong>If you never
-  chose one, the game makes one for you</strong> — a short display name built from your
-  pseudonymous identifier, such as “Hare-1a2b” — and that is what appears on the board. You
-  can replace it at any time on the leaderboard screen.
+  <li><strong>Nickname.</strong> When an Endless or Daily run ends, its score is posted to the global leaderboard and the
+  nickname you chose is stored and shown publicly to other players. <strong>If you never chose one, the game makes one for you</strong> &mdash;
+  a short display name built from your pseudonymous identifier, such as &ldquo;Hare-1a2b&rdquo; &mdash; and that is what appears on the board.
+  You can replace it at any time on the leaderboard screen.<br>
   <em>Purpose: to label your leaderboard entry.</em></li>
 
-  <li><strong>Game scores and progress.</strong> Your score, wave reached, and game mode
-  are stored with your leaderboard entry. A Daily Run entry also stores the day it was
-  played, because each day has its own board. Your personal best runs and unlock progress
-  are also stored locally on your device.
+  <li><strong>Game scores and progress.</strong> Your score, wave reached, and game mode are stored with your leaderboard entry.
+  A Daily Run entry also stores the day it was played, because each day has its own board. Your personal best runs and unlock
+  progress are also stored locally on your device.<br>
   <em>Purpose: leaderboard ranking and game progression.</em></li>
 
-  <li><strong>Gameplay analytics — off unless you say yes.</strong> The first time you open
-  the game we ask, on a screen with two equally weighted choices, whether we may record how
-  you play. <strong>Nothing is recorded unless you choose “Allow”</strong> — collection is
-  switched off before the game starts and is only switched on by your answer. If you
-  consent, we record one short summary per play session, and that summary is the complete
-  list: your pseudonymous identifier, the day you first opened the game and the day of this
-  session, which numbered session it is, which version of the game it is and how many seconds
-  it lasted, how many runs you started and how many you finished, the outcome and length of
-  the first run in the session, which mode you chose first; for each run in the session, the
-  mode, how far it got (campaign field or endless wave), how long it lasted, how it ended, how
-  many kits you were carrying, how many hearts you lost, and how many seconds in you first
-  turned, first found a kit and first lost a heart; which part of the game you were in when
-  you stopped playing; the deepest campaign field and endless wave your device has
-  reached; and a flag recording that you agreed to this. Nothing else is sent — no score, no biome, no route or position, and never your
-  name or any free-form text you type.
-  <em>Purpose: to see where the game is too hard, too slow or not fun.</em>
-  <em>Legal basis: your consent.</em>
-  <strong>You can withdraw consent at any time</strong> from the pause menu
-  (“Share play data”), which switches collection back off immediately. Declining, or later
-  withdrawing, changes nothing else about the game — every mode and the global leaderboard
-  work exactly the same either way.</li>
+  <li><strong>Gameplay analytics &mdash; off unless you say yes.</strong> The first time you open the game we ask, on a screen
+  with two equally weighted choices, whether we may record how you play. <strong>Nothing is recorded unless you choose &ldquo;Allow&rdquo;</strong> &mdash;
+  collection is switched off before the game starts and is only switched on by your answer. If you consent, we record one short summary
+  per play session, and that summary is the complete list: your pseudonymous identifier, the day you first opened the game and the day
+  of this session, which numbered session it is, which version of the game it is and how many seconds it lasted, how many runs you
+  started and how many you finished, the outcome and length of the first run in the session, which mode you chose first; for each run
+  in the session, the mode, how far it got (campaign field or endless wave), how long it lasted, how it ended, how many kits you were
+  carrying, how many hearts you lost, and how many seconds in you first turned, first found a kit and first lost a heart; which part
+  of the game you were in when you stopped playing; the deepest campaign field and endless wave your device has reached; and a flag
+  recording that you agreed to this. Nothing else is sent &mdash; no score, no biome, no route or position, and never your name or
+  any free-form text you type.<br>
+  <em>Purpose: to see where the game is too hard, too slow or not fun. Legal basis: your consent.</em><br>
+  <strong>You can withdraw consent at any time</strong> from the pause menu (&ldquo;Share play data&rdquo;), which switches collection
+  back off immediately. Declining, or later withdrawing, changes nothing else about the game &mdash; every mode and the global leaderboard
+  work the same either way.</li>
 
-  <li><strong>Crash &amp; diagnostic data — none.</strong> The game contains no crash
-  reporting or diagnostics service. If it stops working, nothing about that is sent to us
-  or to anyone else.</li>
+  <li><strong>Crash &amp; diagnostic data &mdash; none collected by Bunvaro Games.</strong> The game contains no crash-reporting or
+  diagnostics service in our backend.</li>
 </ul>
 
-<h3>What we do NOT collect</h3>
-<p>Real name, email address, phone number, precise or coarse location, photos or media,
-contacts, microphone/camera input, advertising ID, or your device’s contact list.
-(The game also does not currently upload gameplay replays.)</p>
+<h3>What Bunvaro Games does NOT collect</h3>
+<p>Real name, email address, phone number, precise location, photos or media, contacts, or microphone/camera input.
+Our own Firebase backend never receives or stores your Advertising ID (the Advertising ID is processed only by Google Mobile Ads when an ad loads).</p>
 
 <h2>3. How data is shared</h2>
-<p>We use <strong>Google Firebase</strong> (Authentication and Cloud Firestore) as a data
-processor. We use no analytics SDK and no crash-reporting service: the play-session summary
-described above is written by the game itself, to our own Firestore database, and only after
-you have agreed — <strong>collection stays off until you consent</strong>. Data is processed
-under Google’s privacy terms:
-<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>
-and <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.
-Your nickname and score are visible to other players on the public leaderboard. We do
-<strong>not</strong> share data with any third party for advertising or marketing.</p>
+<p>We use <strong>Google Firebase</strong> (Authentication and Cloud Firestore) as a data processor for leaderboards and opt-in
+session analytics, and <strong>Google AdMob</strong> to serve optional rewarded video ads on Endless <em>Last Escape</em> requests.
+Data is processed under Google's privacy terms:
+<a href="https://firebase.google.com/support/privacy" rel="noopener">https://firebase.google.com/support/privacy</a> and
+<a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a>.
+Your nickname and score are visible to other players on the public leaderboard. We do not sell your personal data.</p>
 
 <h2>4. Data security and retention</h2>
-<p>Data is transmitted over encrypted connections (HTTPS/TLS). Your leaderboard entry
-(nickname + score) and any play-session summaries are retained until you delete them (see §5).
-Local data stays on your device
-until you uninstall the app or clear its data.</p>
+<p>Data is transmitted over encrypted connections (HTTPS/TLS). Your leaderboard entry (nickname + score) and any play-session
+summaries are retained until you delete them (see &sect;5). Local data stays on your device until you uninstall the app or clear its data.</p>
 
 <h2 id="delete-your-data">5. Your choices and how to delete your data</h2>
 <ul>
-  <li><strong>Analytics.</strong> You are asked once, on first launch, and nothing is
-  recorded unless you agree. You can change that answer at any time from the pause menu
-  (“Share play data”). Withdrawing is as easy as giving consent and takes effect
-  immediately. Session summaries already sent are removed by “Delete my data” below, or by
-  emailing the address at the top of this policy.</li>
-  <li><strong>Your leaderboard entry — you can delete it yourself, in the game.</strong>
-  Open the leaderboard screen and use <strong>“Delete my data”</strong>. It asks you to
-  confirm, then removes your leaderboard entries, your stored nickname and every
-  play-session summary sent from your device, and switches “Share play data” off so nothing
-  new is sent. It is offered to every player who has anything stored with us, whether or not
-  you set a nickname. You do not need
-  to contact us and you do not need to explain why. If you would rather write to us instead,
-  email the address at the top of this policy — because nicknames are not guaranteed unique,
-  include your <strong>nickname</strong>, your <strong>approximate score</strong>, and the
-  <strong>approximate date</strong> you set it, so we can identify the right entry.</li>
-  <li><strong>Local data.</strong> Everything stored on your device — best scores, progress,
-  unlocks, your consent answer — is removed when you uninstall the app or clear its storage
-  in Android settings.</li>
-  <li>Depending on where you live, you may have rights to access, correct or delete your
-  data (e.g. GDPR / CCPA); contact us at the address above to exercise them.</li>
+  <li><strong>Analytics.</strong> You are asked once, on first launch, and nothing is recorded unless you agree. You can change that
+  answer at any time from the pause menu (&ldquo;Share play data&rdquo;). Withdrawing is as easy as giving consent and takes effect
+  immediately. Session summaries already sent are removed by &ldquo;Delete my data&rdquo; below, or by emailing the address at the top of this policy.</li>
+  <li><strong>Your leaderboard entry &mdash; you can delete it yourself, in the game.</strong> Open the leaderboard screen and use
+  <strong>&ldquo;Delete my data&rdquo;</strong>. It asks you to confirm, then removes your leaderboard entries, your stored nickname and every
+  play-session summary sent from your device, and switches &ldquo;Share play data&rdquo; off so nothing new is sent. It is offered to
+  every player who has anything stored with us, whether or not you set a nickname. If you would rather write to us instead, email
+  <a href="mailto:bunvarogames@gmail.com">bunvarogames@gmail.com</a> with your <strong>nickname</strong>, <strong>approximate score</strong>,
+  and <strong>approximate date</strong>.</li>
+  <li><strong>Local data.</strong> Everything stored on your device is removed when you uninstall the app or clear its storage in Android settings.</li>
+  <li>Depending on where you live, you may have rights to access, correct or delete your data (e.g. GDPR / CCPA); contact us at the address above to exercise them.</li>
 </ul>
 
 <h2>6. Age and personal information</h2>
-<p>Hare Run does not ask for or knowingly collect personal details such as a name, email
-address, or contact information from any player — there is no sign-up, and accounts are
-pseudonymous by design. If you believe a nickname or leaderboard entry should be removed,
-contact us at the address above.</p>
+<p>Hare Run does not ask for or knowingly collect personal details such as a name, email address, or contact information from any player &mdash;
+there is no sign-up, and accounts are pseudonymous by design. If you believe a nickname or leaderboard entry should be removed, contact us at the address above.</p>
 
 <h2>7. Changes to this policy</h2>
-<p>If we change what we collect or how we use it — for example if we add advertising — we
-will update this policy and change the effective date at the top before the change takes
-effect.</p>
+<p>If we change what we collect or how we use it, we will update this policy and change the effective date at the top before the change takes effect.</p>
 
 <h2>8. Contact</h2>
-<p>Questions or requests:
-<a href="mailto:bunvarogames@gmail.com">bunvarogames@gmail.com</a>.</p>
-
-<p class="store"><a href="https://play.google.com/store/apps/details?id=com.harerun.app"><img
-  src="google-play-badge.png" alt="Get it on Google Play" width="200" height="77"></a></p>
+<p>Questions or requests: <a href="mailto:bunvarogames@gmail.com">bunvarogames@gmail.com</a>.</p>
 
 <footer>
-  Hare Run is made by Bunvaro Games. This privacy-policy page itself uses no cookies, no
-  analytics trackers, and no third-party requests — that note is about this document, not
-  the app; see the sections above for what the app collects.
-  Google Play and the Google Play logo are trademarks of Google LLC.
+  &copy; Bunvaro Games &middot; Hare Run (<code>com.harerun.app</code>) &middot; This page uses no cookies, web trackers, or external analytics scripts.
 </footer>
 
 </main>
