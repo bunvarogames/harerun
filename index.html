@@ -100,6 +100,38 @@
   .mode-card h3 { margin:0 0 .35rem; font-size:1rem; letter-spacing:.04em; text-transform:uppercase; }
   .mode-card p { margin:0; font-size:.95rem; line-height:1.45; }
 
+  .whats-new {
+    background:var(--card);
+    border:1px solid rgba(200,165,116,0.35);
+    border-radius:10px;
+    padding:1.2rem 1.3rem;
+    margin:1.75rem 0;
+  }
+  .whats-new h2 { margin:0 0 .5rem; font-size:1.15rem; color:var(--accent); }
+  .whats-new ul { margin:.4rem 0 0; padding-left:1.15rem; }
+  .whats-new li { margin:.35rem 0; font-size:.95rem; }
+
+  .shots {
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(10rem, 1fr));
+    gap:.85rem;
+    margin:1rem 0 1.75rem;
+  }
+  .shot {
+    margin:0;
+    background:var(--card);
+    border:1px solid var(--rule);
+    border-radius:10px;
+    overflow:hidden;
+  }
+  .shot img { display:block; width:100%; height:auto; }
+  .shot figcaption {
+    padding:.5rem .65rem;
+    font-size:.82rem;
+    line-height:1.35;
+    color:var(--dim);
+  }
+
   .meta { color:var(--dim); font-size:.95rem; margin:0 0 1.75rem; }
   .meta div { margin:.15rem 0; }
   ul { padding-left:1.15rem; }
@@ -150,6 +182,46 @@
     <strong>No forced ads or banners</strong> &mdash; only an optional rewarded video if you choose a
     <em>Last Escape</em> second chance in Endless. No account required.
   </p>
+</section>
+
+<section class="whats-new" aria-label="What's New in 1.0.14">
+  <h2>What&rsquo;s New in 1.0.14</h2>
+  <ul>
+    <li><strong>Painterly Wildlife Overhaul:</strong> Redesigned characters, 2&times;2 biome foliage, and improved hare coat contrast across Meseta, Forest, and Arctic Tundra.</li>
+    <li><strong>Smarter Pack Coordination &amp; Tactical Terrain:</strong> Refined hound pack tactics plus biome-specific terrain zones &mdash; plowed furrows on Meseta, fallen logs in Forest, and deep snowdrifts on Tundra.</li>
+    <li><strong>Redesigned Campaign Map &amp; Perfect Harvest:</strong> Jump to or retry any unlocked field directly, and earn a <em>Perfect Harvest (+300)</em> bonus for collecting every carrot.</li>
+    <li><strong>Refined Menus &amp; Intro:</strong> Re-rendered opening film, unified menus, and direct Daily Leaderboard access.</li>
+  </ul>
+</section>
+
+<section aria-label="Screenshots">
+  <h2>In-Game Screenshots</h2>
+  <div class="shots">
+    <figure class="shot">
+      <img src="screenshots/01_tundra_chase.jpg" alt="Hare outrunning a hound pack across Arctic Tundra" width="540" height="1158" loading="lazy">
+      <figcaption>Arctic Tundra &mdash; Outrun the hunting pack</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="screenshots/02_meseta_night.jpg" alt="Night chase on Meseta under moonlight" width="540" height="1158" loading="lazy">
+      <figcaption>Meseta at Night &mdash; Moonlight &amp; stealth</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="screenshots/03_forest_near_miss.jpg" alt="Near miss dodging three hounds in the Forest" width="540" height="1158" loading="lazy">
+      <figcaption>Forest &mdash; Dodge three hounds in the brush</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="screenshots/04_perfect_harvest.jpg" alt="Perfect Harvest bonus while heading to the open burrow" width="540" height="1158" loading="lazy">
+      <figcaption>Perfect Harvest (+300) &mdash; Every carrot counts</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="screenshots/05_endless_draft.jpg" alt="Endless mode wave draft choosing upgrades or risk cards" width="540" height="1158" loading="lazy">
+      <figcaption>Endless Draft &mdash; Upgrades or &times;2 risk</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="screenshots/06_leaderboard_rank.jpg" alt="End screen showing top 3 global ranking" width="540" height="1158" loading="lazy">
+      <figcaption>Global Leaderboards &mdash; Daily &amp; Endless</figcaption>
+    </figure>
+  </div>
 </section>
 
 <hr id="privacy-policy">
